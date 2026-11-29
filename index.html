@@ -1,0 +1,104 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Planets - Mercury</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo">THE PLANETS</a>
+
+      <input type="checkbox" class="menu" />
+      <label for="menu" class="burger" aria-label="Ouvrir le menu ">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav_list">
+          <li><a href="#" class="nav__link mercury">Mercury</a></li>
+          <li><a href="#" class="nav__link venus">Venus</a></li>
+          <li><a href="#" class="nav__link earth">Earth</a></li>
+          <li><a href="#" class="nav__link mars">Mars</a></li>
+          <li><a href="#" class="nav__link jupiter">Jupiter</a></li>
+          <li><a href="#" class="nav__link saturn">Saturn</a></li>
+          <li><a href="#" class="nav__link uranus">Uranus</a></li>
+          <li><a href="#" class="nav__link neptune">Neptune</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="planet">
+      <svg
+        alt="Illustration de la planète Mercury"
+        width="290"
+        height="290"
+        viewBox="0 0 290 290"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <mask
+          id="mask0_0_12044"
+          style="mask-type: luminance"
+          maskUnits="userSpaceOnUse"
+          x="0"
+          y="0"
+          width="290"
+          height="290"
+        >
+          <circle cx="145" cy="145" r="145" fill="white" />
+        </mask>
+        <g mask="url(#mask0_0_12044)">
+          <rect
+            opacity="0.0775757"
+            x="146"
+            width="145"
+            height="290"
+            fill="black"
+          />
+        </g>
+      </svg>
+
+      <section class="planetinfo">
+        <h1 class="planet-name">Mercury</h1>
+        <p class="planet-text">
+          Mercury is the smallest planet in the Solar <br />
+          System and the closest to the Sun. Its orbit <br />
+          around the Sun takes 87.97 Earth days, the <br />
+          shortest of all the Sun's planets. Mercury is one <br />
+          of four terrestrial planets in the Solar System,<br />
+          and is a rocky body like Earth.
+        </p>
+        <p class="planet__source">
+          Source :
+          <a
+            href="https://en.wikipedia.org/wiki/Mercury_(planet)"
+            target="_blank"
+            rel="noopener"
+            >Wikipedia</a
+          >
+        </p>
+      </section>
+      <ul class="tabs">
+        <li class="stat">
+          <span class="stat_label">ROTATION TIME</span>
+          <strong class="stat_value">58.6 days</strong>
+        </li>
+        <li class="stat">
+          <span class="stat_label">REVOLUTION TIME</span>
+          <strong class="stat_value">87.97 days</strong>
+        </li>
+        <li class="stat">
+          <span class="stat_label">radius</span>
+          <strong class="stat_value">2,439.7 km</strong>
+        </li>
+        <li class="stat">
+          <span class="stat_label">AVERAGE TEMP.</span>
+          <strong class="stat_value">430°c</strong>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

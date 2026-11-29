@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #070724;
+  --text: #ffffff;
+  --mercury: #def4fc;
+  --venus: #f7cc7f;
+  --earth: #545bfe;
+  --mars: #ff6a45;
+  --jupiter: #ecad7a;
+  --saturn: #fccc6b;
+  --uranus: #65f0d5;
+  --neptune: #497efa;
+  --accent: #419ebb;
+  --line: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "League Spartan", sans-serif;
+}
+
